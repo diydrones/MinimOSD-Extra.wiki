@@ -1,4 +1,4 @@
-# Hedaing Rose
+# Heading Rose
 
 This panel is a rough Compass.
 
